@@ -42,7 +42,11 @@ My next goal is to learn movement, and how to control the "character" using the 
 Kaboom.js could help me create a simple game by allowing me to add characters, and  movement. For example, I could use it to create a player that moves around the screen, jumps over obstacles, and collects items. The game could also have different levels, backgrounds, and goals to make it more interesting. I still need to plan exactly how the game will work and which Kaboom features I want to include. My next steps are to keep experimenting with Kaboom, learn more about its functions, and decide what extra features I’ll use if I have time.
 
 ## Engineer Design Process
-The Engineer Design Process is deciding how exactly I'm going to use my tool. I know I'll be using Kaboom, but I don't know what features I'll be using yet. The reason I'm making this app is to have a way to wind down when others and I need a break. 
+The Engineer Design Process is the stage my project is in, which is deciding how exactly I'm going to use my tool. The reason I'm making this app is so people have a way to unwind after being stressed out. I  I'll be exploring Kaboom, and learning to do things like using the spacebar to jump and code to use the arrow keys to move the character.
+
+## Sources
+I used the Kaboom.js website to learn about the library and look at examples of how to use it. I also watched YouTube videos about Kaboom.js and how it works with JavaScript. These videos were helpful for understanding how to create games, add characters, and make objects move on the screen. I also followed along with examples and tried different code in my files to practice using Kaboom.js and understand how its features work.
+
 
 ## Skills
 I learned how to tinker with my tool and learn code relevant to what I want to make. Instead of writing code that is very random, I tinkered with code to make a characrer, which was the red square. I also acnowledged that I need to tinker with code that allows me to move the character to get closer to creating the game. 
